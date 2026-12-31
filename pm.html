@@ -771,6 +771,20 @@
         .mini-card img { height:210px; object-fit:contain; object-position:center; padding:14px; }
         .case-compact .compact-body { padding:28px; background:#faf9fc; border:1px solid #ece9f2; border-radius:6px; }
         .case-compact .evidence-shot { background:#fff; }
+        @media (min-width:761px) {
+            #zhixue-ai-service .compact-body { grid-template-columns:minmax(0,2fr) minmax(0,1fr); }
+        }
+        #zhixue-ai-service .case-metrics {
+            grid-template-columns:minmax(0,1fr);
+            align-self:center;
+            margin:0;
+            padding:24px 18px;
+            background:#fff;
+            border:1px solid #e4e0ed;
+            border-radius:6px;
+        }
+        #zhixue-ai-service .case-metric { display:block; text-align:center; }
+        #zhixue-ai-service .case-metric span { margin-top:8px; }
         .project-index a { border-radius:4px; }
         .project-index a:hover .index-arrow { transform:translate(2px,-2px); }
         .project-index .index-arrow { transition:transform .15s; }
@@ -1121,10 +1135,6 @@
 <h3 id="zhixue-ai-service-title">客服系统 AI 自动回复模块重构</h3>
 <p class="case-subtitle">浙江知学 · 开发工程师｜负责模块方案设计、开发、上线与评测</p>
 </div></div>
-<div class="case-metrics">
-<div class="case-metric"><strong>低于 50%</strong><span>原模块整体自动回复率</span></div>
-<div class="case-metric"><strong>约 75%</strong><span>上线后整体自动回复率</span></div>
-</div>
 <div class="compact-body"><div class="case-copy">
 <p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
 <ul>
@@ -1132,7 +1142,11 @@
 <li><strong>方案与取舍：</strong> 用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。复用已有接口和知识库，补充本地工具与业务接口。</li>
 <li><strong>评测与迭代：</strong> 离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</li>
 </ul>
-</div></div>
+</div>
+<div class="case-metrics">
+<div class="case-metric"><strong>约 75%</strong><span>上线后整体自动回复率</span></div>
+</div>
+</div>
 </article>
 
 <article class="project-case" id="dk-knowledge" aria-labelledby="dk-knowledge-title">
