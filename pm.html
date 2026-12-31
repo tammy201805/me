@@ -1106,17 +1106,38 @@
 <p class="freelance-lead">2023.10 起以独立工作者身份工作：为高校、企业和内容团队交付 AI 项目，也独立上线自有产品。负责需求访谈、AI 边界与验收标准、上线后迭代；开发借助 Claude Code、Codex 完成，因此对模型能力边界、成本和工程取舍有一手判断。</p>
 <p class="type-legend"><b>客户项目</b> 为外部客户交付 · <b>自研产品</b> 自己定义、上线并运营</p>
 <nav class="project-index" aria-label="项目目录">
-<a href="#dk-knowledge"><span class="index-number">01</span><span>数字钥匙售后知识中心<em>客户项目 · RAG · AI 预诊</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-<a href="#zhiying"><span class="index-number">02</span><span>知应 AI 助手<em>客户项目 · 企业与高校 RAG · 已交付 2 家</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-<a href="#life-agent"><span class="index-number">03</span><span>生命演化模拟器<em>客户项目 · 多模态生成工作流</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-<a href="#dream-meant"><span class="index-number">04</span><span>AI 心理释梦 · DreamMeant<em>自研产品 · ToC · 评测驱动</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-<a href="#other-products"><span class="index-number">05</span><span>其他 AI 产品<em>Readme Craft · 英语真题卷</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
-<a href="#zhixue-ai-service"><span class="index-number">06</span><span>客服系统 AI 自动回复模块重构<em>浙江知学 · 公司项目 · 客服 Agent</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#zhixue-ai-service"><span class="index-number">01</span><span>客服系统 AI 自动回复模块重构<em>浙江知学 · 公司项目 · 客服 Agent</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#dk-knowledge"><span class="index-number">02</span><span>数字钥匙售后知识中心<em>客户项目 · RAG · AI 预诊</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#zhiying"><span class="index-number">03</span><span>知应 AI 助手<em>客户项目 · 企业与高校 RAG · 已交付 2 家</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#life-agent"><span class="index-number">04</span><span>生命演化模拟器<em>客户项目 · 多模态生成工作流</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#dream-meant"><span class="index-number">05</span><span>AI 心理释梦 · DreamMeant<em>自研产品 · ToC · 评测驱动</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#other-products"><span class="index-number">06</span><span>其他 AI 产品<em>Readme Craft · 英语真题卷</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
 <a class="index-auto" href="#original-cases"><span class="index-number">AUTO</span><span>车联网 · 数字钥匙<em>2016–2023 · Wiggler / 吉利 / 雷克萨斯</em></span><span class="index-arrow" aria-hidden="true">↓</span></a>
 </nav>
 
+<article class="project-case case-compact" id="zhixue-ai-service" aria-labelledby="zhixue-ai-service-title">
+<div class="case-heading"><div>
+<div class="case-meta"><span class="case-number">01</span><span class="case-type">公司项目</span><span>2026.11–2026.12</span></div>
+<h3 id="zhixue-ai-service-title">客服系统 AI 自动回复模块重构</h3>
+<p class="case-subtitle">浙江知学 · 开发工程师｜负责模块方案设计、开发、上线与评测</p>
+</div></div>
+<div class="case-metrics">
+<div class="case-metric"><strong>低于 50%</strong><span>原模块整体自动回复率</span></div>
+<div class="case-metric"><strong>约 75%</strong><span>上线后整体自动回复率</span></div>
+<div class="case-metric"><strong>90%</strong><span>业务目标</span></div>
+</div>
+<div class="compact-body"><div class="case-copy">
+<p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
+<ul>
+<li><strong>需求分析：</strong> 从数据库分层抽取历史会话，梳理咨询意图。</li>
+<li><strong>方案与取舍：</strong> 用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。复用已有接口和知识库，补充本地工具与业务接口。</li>
+<li><strong>评测与迭代：</strong> 离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</li>
+</ul>
+</div></div>
+</article>
+
 <article class="project-case" id="dk-knowledge" aria-labelledby="dk-knowledge-title">
-<div class="case-heading"><div><div class="case-meta"><span class="case-number">01</span><span class="case-type">客户项目</span><span>2026.08</span></div><h3 id="dk-knowledge-title">数字钥匙售后知识中心</h3><p class="case-subtitle">AI 预诊 + RAG 知识库｜把分散的排查经验沉淀为知识库，帮二线支持快速定位故障根因</p><p class="case-subtitle">负责：需求定义 / 成功指标 / RAG 与预诊链路 / 评测 / AI 协同开发</p></div></div>
+<div class="case-heading"><div><div class="case-meta"><span class="case-number">02</span><span class="case-type">客户项目</span><span>2026.08</span></div><h3 id="dk-knowledge-title">数字钥匙售后知识中心</h3><p class="case-subtitle">AI 预诊 + RAG 知识库｜把分散的排查经验沉淀为知识库，帮二线支持快速定位故障根因</p><p class="case-subtitle">负责：需求定义 / 成功指标 / RAG 与预诊链路 / 评测 / AI 协同开发</p></div></div>
 <div class="case-metrics">
 <div class="case-metric"><strong>82%</strong><span>前 3 根因命中率 · 离线评测<br>上线门槛 ≥60%，知识覆盖上限 84%</span></div>
 <div class="case-metric"><strong>94%</strong><span>预诊方案正确率 · 离线评测</span></div>
@@ -1145,7 +1166,7 @@
 </article>
 
 <article class="project-case case-compact" id="zhiying" aria-labelledby="zhiying-title">
-<div class="case-heading"><div><div class="case-meta"><span class="case-number">02</span><span class="case-type">客户项目</span><span class="case-status">已交付 2 家</span><span>2026.03</span></div><h3 id="zhiying-title">知应 AI 助手</h3><p class="case-subtitle">企业与高校 AI 智能助手定制（RAG）｜用机构自有资料回答高频咨询，按问题类型分流，减少人工介入</p><p class="case-subtitle">负责：需求访谈 / AI 边界与验收标准 / 产品设计 / 开发 / 交付与迭代</p></div></div>
+<div class="case-heading"><div><div class="case-meta"><span class="case-number">03</span><span class="case-type">客户项目</span><span class="case-status">已交付 2 家</span><span>2026.03</span></div><h3 id="zhiying-title">知应 AI 助手</h3><p class="case-subtitle">企业与高校 AI 智能助手定制（RAG）｜用机构自有资料回答高频咨询，按问题类型分流，减少人工介入</p><p class="case-subtitle">负责：需求访谈 / AI 边界与验收标准 / 产品设计 / 开发 / 交付与迭代</p></div></div>
 <div class="case-metrics">
 <div class="case-metric"><strong>约 50%</strong><span>人工咨询量下降</span></div>
 <div class="case-metric"><strong>2k+ 次</strong><span>单客户累计问答量</span></div>
@@ -1168,7 +1189,7 @@
 </article>
 
 <article class="project-case" id="life-agent" aria-labelledby="life-agent-title">
-<div class="case-heading"><div><div class="case-meta"><span class="case-number">03</span><span class="case-type">客户项目</span><span class="case-status">已交付</span><span>2026.05</span></div><h3 id="life-agent-title">生命演化模拟器</h3><p class="case-subtitle">多模态 AIGC 短视频生成工作流｜文本一键生成“物体生命演化”科普短片</p><p class="case-subtitle">负责：产品定义 / 工作流与 Prompt 设计 / 评测与成本控制</p></div></div>
+<div class="case-heading"><div><div class="case-meta"><span class="case-number">04</span><span class="case-type">客户项目</span><span class="case-status">已交付</span><span>2026.05</span></div><h3 id="life-agent-title">生命演化模拟器</h3><p class="case-subtitle">多模态 AIGC 短视频生成工作流｜文本一键生成“物体生命演化”科普短片</p><p class="case-subtitle">负责：产品定义 / 工作流与 Prompt 设计 / 评测与成本控制</p></div></div>
 <div class="case-metrics">
 <div class="case-metric"><strong>500+</strong><span>总产出视频</span></div>
 <div class="case-metric"><strong>88.7%</strong><span>云端出片成功率<br>失败口径：生成报错</span></div>
@@ -1194,7 +1215,7 @@
 </article>
 
 <article class="project-case" id="dream-meant" aria-labelledby="dream-meant-title">
-<div class="case-heading"><div><div class="case-meta"><span class="case-number">04</span><span class="case-type">自研产品</span><span class="case-status">已上线</span><span>2025.03</span></div><h3 id="dream-meant-title">AI 心理释梦 · DreamMeant</h3><p class="case-subtitle">面向英语用户的心理学视角 AI 释梦产品（ToC）</p><p class="case-subtitle">独立负责：产品定义 / AI 方案与评测 / 模型选型与成本控制 / 全栈开发上线</p><a class="case-link" href="https://dreammeant.com/" target="_blank" rel="noopener">访问产品 dreammeant.com ↗</a></div></div>
+<div class="case-heading"><div><div class="case-meta"><span class="case-number">05</span><span class="case-type">自研产品</span><span class="case-status">已上线</span><span>2025.03</span></div><h3 id="dream-meant-title">AI 心理释梦 · DreamMeant</h3><p class="case-subtitle">面向英语用户的心理学视角 AI 释梦产品（ToC）</p><p class="case-subtitle">独立负责：产品定义 / AI 方案与评测 / 模型选型与成本控制 / 全栈开发上线</p><a class="case-link" href="https://dreammeant.com/" target="_blank" rel="noopener">访问产品 dreammeant.com ↗</a></div></div>
 <div class="case-metrics">
 <div class="case-metric"><strong>60 个梦</strong><span>评测集<br>含危机、性、创伤等敏感场景</span></div>
 <div class="case-metric"><strong>100%</strong><span>危机样本识别全对<br>普通梦无误判</span></div>
@@ -1222,7 +1243,7 @@
 
 
 <section class="project-case" id="other-products" aria-labelledby="other-title">
-<div class="case-heading"><div><div class="case-meta"><span class="case-number">05</span></div><h3 id="other-title">其他 AI 产品</h3><p class="case-subtitle">均独立完成需求、设计、开发与上线</p></div></div>
+<div class="case-heading"><div><div class="case-meta"><span class="case-number">06</span></div><h3 id="other-title">其他 AI 产品</h3><p class="case-subtitle">均独立完成需求、设计、开发与上线</p></div></div>
 <div class="mini-grid">
 <figure class="mini-card" id="readme-craft"><button type="button" class="evidence-open" data-evidence-src="src/pm/evidence-20261015/readme-home.png" data-evidence-caption="Readme Craft 首页" aria-label="放大：Readme Craft 首页"><img src="src/pm/evidence-20261015/readme-home.png" loading="lazy" decoding="async" alt="Readme Craft 首页"></button><figcaption><strong>Readme Craft</strong><p>AI 个人主页生成工具。输入 GitHub 账号，AI 自动提炼项目亮点，生成个人主页并一键部署。</p><a class="case-link" href="https://aidulia.cn/" target="_blank" rel="noopener">打开在线产品 ↗</a></figcaption></figure>
 <figure class="mini-card" id="ai-avatar"><button type="button" class="evidence-open" data-evidence-src="src/pm/evidence-20261028/avatar-home.jpg" data-evidence-caption="个人数字分身首页" aria-label="放大：个人数字分身首页"><img src="src/pm/evidence-20261028/avatar-home.jpg" loading="lazy" decoding="async" alt="个人数字分身首页：动态表情机器人、嗨，我是晓迪的 AI 分身、提问输入框与推荐问题"></button><figcaption><strong>个人数字分身（avatar.aidulia.cn）</strong><p>张晓迪的 AI 分身，面试官可直接提问了解经历与项目，只依据本人资料回答。</p><a class="case-link" href="https://avatar.aidulia.cn/" target="_blank" rel="noopener">和 AI 分身对话 ↗</a></figcaption></figure>
@@ -1236,27 +1257,6 @@
 </div>
 </div>
 </section>
-
-<article class="project-case case-compact" id="zhixue-ai-service" aria-labelledby="zhixue-ai-service-title">
-<div class="case-heading"><div>
-<div class="case-meta"><span class="case-number">06</span><span class="case-type">公司项目</span><span>2026.11–2026.12</span></div>
-<h3 id="zhixue-ai-service-title">客服系统 AI 自动回复模块重构</h3>
-<p class="case-subtitle">浙江知学 · 开发工程师｜负责模块方案设计、开发、上线与评测</p>
-</div></div>
-<div class="case-metrics">
-<div class="case-metric"><strong>低于 50%</strong><span>原模块整体自动回复率</span></div>
-<div class="case-metric"><strong>约 75%</strong><span>上线后整体自动回复率</span></div>
-<div class="case-metric"><strong>90%</strong><span>业务目标</span></div>
-</div>
-<div class="compact-body"><div class="case-copy">
-<p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
-<ul>
-<li><strong>需求分析：</strong> 从数据库分层抽取历史会话，梳理咨询意图。</li>
-<li><strong>方案与取舍：</strong> 用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。复用已有接口和知识库，补充本地工具与业务接口。</li>
-<li><strong>评测与迭代：</strong> 离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</li>
-</ul>
-</div></div>
-</article>
 </div>
 </section>
 <!-- freelance-projects:end -->
