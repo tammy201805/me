@@ -771,20 +771,34 @@
         .mini-card img { height:210px; object-fit:contain; object-position:center; padding:14px; }
         .case-compact .compact-body { padding:28px; background:#faf9fc; border:1px solid #ece9f2; border-radius:6px; }
         .case-compact .evidence-shot { background:#fff; }
-        @media (min-width:761px) {
-            #zhixue-ai-service .compact-body { grid-template-columns:minmax(0,2fr) minmax(0,1fr); }
+        #zhixue-ai-service .case-columns { gap:clamp(24px, 5vw, 72px); }
+        #zhixue-ai-service .zhixue-result {
+            display:flex;
+            flex-wrap:wrap;
+            align-items:baseline;
+            gap:4px 14px;
+            margin-top:20px;
+            padding-top:16px;
+            border-top:1px solid #e8e5f0;
         }
-        #zhixue-ai-service .case-metrics {
-            grid-template-columns:minmax(0,1fr);
-            align-self:center;
+        #zhixue-ai-service .zhixue-result strong { min-width:0; color:#b31b90; }
+        #zhixue-ai-service .zhixue-result span { margin:0; }
+        #zhixue-ai-service .zhixue-execution {
             margin:0;
-            padding:24px 18px;
-            background:#fff;
-            border:1px solid #e4e0ed;
-            border-radius:6px;
+            border-top:1px solid #e8e5f0;
         }
-        #zhixue-ai-service .case-metric { display:block; text-align:center; }
-        #zhixue-ai-service .case-metric span { margin-top:8px; }
+        #zhixue-ai-service .zhixue-execution > div {
+            display:grid;
+            grid-template-columns:5em minmax(0,1fr);
+            gap:12px;
+            padding:10px 0;
+            border-bottom:1px solid #e8e5f0;
+        }
+        #zhixue-ai-service .zhixue-execution dt { color:#27273e; font-weight:600; }
+        #zhixue-ai-service .zhixue-execution dd { margin:0; }
+        @media (max-width:760px) {
+            #zhixue-ai-service .zhixue-execution > div { grid-template-columns:minmax(0,1fr); gap:2px; padding:8px 0; }
+        }
         .project-index a { border-radius:4px; }
         .project-index a:hover .index-arrow { transform:translate(2px,-2px); }
         .project-index .index-arrow { transition:transform .15s; }
@@ -1129,23 +1143,45 @@
 <a class="index-auto" href="#original-cases"><span class="index-number">AUTO</span><span>车联网 · 数字钥匙<em>2016–2023 · Wiggler / 吉利 / 雷克萨斯</em></span><span class="index-arrow" aria-hidden="true">↓</span></a>
 </nav>
 
-<article class="project-case case-compact" id="zhixue-ai-service" aria-labelledby="zhixue-ai-service-title">
+<article class="project-case" id="zhixue-ai-service" aria-labelledby="zhixue-ai-service-title">
 <div class="case-heading"><div>
 <div class="case-meta"><span class="case-number">01</span><span class="case-type">公司项目</span><span>2026.11–2026.12</span></div>
 <h3 id="zhixue-ai-service-title">客服系统 AI 自动回复模块重构</h3>
-<p class="case-subtitle">浙江知学 · 开发工程师｜负责模块方案设计、开发、上线与评测</p>
+<p class="case-subtitle">浙江知学 · 开发工程师</p>
 </div></div>
-<div class="compact-body"><div class="case-copy">
-<p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
-<ul>
-<li><strong>需求分析：</strong> 从数据库分层抽取历史会话，梳理咨询意图。</li>
-<li><strong>方案与取舍：</strong> 用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。复用已有接口和知识库，补充本地工具与业务接口。</li>
-<li><strong>评测与迭代：</strong> 离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</li>
-</ul>
-</div>
-<div class="case-metrics">
-<div class="case-metric"><strong>约 75%</strong><span>上线后整体自动回复率</span></div>
-</div>
+<div class="case-columns">
+  <div>
+    <h4>项目背景</h4>
+    <div class="case-copy">
+      <p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
+      <p>负责模块方案设计、开发、上线与评测。</p>
+    </div>
+    <div class="case-metric zhixue-result">
+      <strong>约 75%</strong>
+      <span>上线后整体自动回复率</span>
+    </div>
+  </div>
+  <div>
+    <h4>执行过程</h4>
+    <dl class="case-copy zhixue-execution">
+      <div>
+        <dt>需求分析</dt>
+        <dd>从数据库分层抽取历史会话，梳理咨询意图。</dd>
+      </div>
+      <div>
+        <dt>方案设计</dt>
+        <dd>用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。</dd>
+      </div>
+      <div>
+        <dt>能力复用</dt>
+        <dd>复用已有接口和知识库，补充本地工具与业务接口。</dd>
+      </div>
+      <div>
+        <dt>评测与迭代</dt>
+        <dd>离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</dd>
+      </div>
+    </dl>
+  </div>
 </div>
 </article>
 
