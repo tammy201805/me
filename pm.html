@@ -1083,7 +1083,7 @@
 <h2 id="profile-title">履历概览</h2>
 <div class="profile-grid">
 <div><h3>工作经历</h3><ul>
-<li><span>2026.11 — 2026.12</span><b>浙江知学网络科技有限公司 · 开发工程师</b> · 客服系统 AI 自动回复模块重构。新版模块已在现有客服系统中上线，与旧版并行运行，在旧版无法回答时接管回复。末版评估显示，按全部咨询量计算，整体自动回复率约为 75%。</li>
+<li><span>2026.11 — 2026.12</span><b>浙江知学网络科技有限公司 · 开发工程师</b> · AI 客服方案设计、开发与评测</li>
 <li><span>2023.10 — 2026.11</span><b>独立工作者</b> · 客户项目交付 + 自研产品</li>
 <li><span>2019 — 2023</span><b>银基科技 · 产品经理</b> · 数字钥匙 / 车联网,产品覆盖云端、移动端、车端、智能手表等多种形态</li>
 <li><span>2016 — 2019</span><b>银基科技 · 体验设计师</b> · 数字钥匙产品交互与视觉</li>
@@ -1111,6 +1111,7 @@
 <a href="#life-agent"><span class="index-number">03</span><span>生命演化模拟器<em>客户项目 · 多模态生成工作流</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
 <a href="#dream-meant"><span class="index-number">04</span><span>AI 心理释梦 · DreamMeant<em>自研产品 · ToC · 评测驱动</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
 <a href="#other-products"><span class="index-number">05</span><span>其他 AI 产品<em>Readme Craft · 英语真题卷</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
+<a href="#zhixue-ai-service"><span class="index-number">06</span><span>客服系统 AI 自动回复模块重构<em>浙江知学 · 公司项目 · 客服 Agent</em></span><span class="index-arrow" aria-hidden="true">↗</span></a>
 <a class="index-auto" href="#original-cases"><span class="index-number">AUTO</span><span>车联网 · 数字钥匙<em>2016–2023 · Wiggler / 吉利 / 雷克萨斯</em></span><span class="index-arrow" aria-hidden="true">↓</span></a>
 </nav>
 
@@ -1235,6 +1236,28 @@
 </div>
 </div>
 </section>
+
+<article class="project-case case-compact" id="zhixue-ai-service" aria-labelledby="zhixue-ai-service-title">
+<div class="case-heading"><div>
+<div class="case-meta"><span class="case-number">06</span><span class="case-type">公司项目</span><span>2026.11–2026.12</span></div>
+<h3 id="zhixue-ai-service-title">客服系统 AI 自动回复模块重构</h3>
+<p class="case-subtitle">浙江知学 · 开发工程师｜负责模块方案设计、开发与评测</p>
+</div></div>
+<div class="case-metrics">
+<div class="case-metric"><strong>低于 50%</strong><span>原模块整体自动回复率</span></div>
+<div class="case-metric"><strong>约 75%</strong><span>末版整体自动回复率 · 按全部咨询量统计</span></div>
+<div class="case-metric"><strong>90%</strong><span>业务目标</span></div>
+</div>
+<div class="compact-body"><div class="case-copy">
+<p>原自动回复模块难以识别退款、选购等咨询中同一条消息里的多个诉求。</p>
+<ul>
+<li><strong>需求分析：</strong> 从数据库分层抽取历史会话，梳理咨询意图。</li>
+<li><strong>方案与取舍：</strong> 用 Skill 划定各类意图的处理边界，由客服 Agent 按诉求查知识库、查询业务数据或调用接口执行操作。复用已有接口和知识库，补充本地工具与业务接口。</li>
+<li><strong>评测与迭代：</strong> 离线以历史人工回复为参考自动标注，线上分层抽样交客服复核。通过全链路追踪定位问题，调整 Skill、补充知识和工具能力。</li>
+<li><strong>上线方式：</strong> 新版与旧版并行运行，旧版无法回答时由新版接管。</li>
+</ul>
+</div></div>
+</article>
 </div>
 </section>
 <!-- freelance-projects:end -->
